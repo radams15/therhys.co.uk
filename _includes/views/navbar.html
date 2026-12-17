@@ -1,11 +1,15 @@
 <div id='main_nav' class='navbar'>
 	<a href='/'>Home</a>
-    <a href='/about.html' class=''>About</a>
-    <a href='/projects.html' class=''>Projects</a>
-    <a href='/blog.html' class=''>Blog</a>
-    <a href='/links.html' class=''>Links</a>
-    <a href='/contact.html' class=''>Contact</a>
 
+  {% for item in site.nav %}
+      {% assign class = nil %}
+      {% if page.url contains item.url %}
+          {% assign class = 'nav_selected' %}
+      {% endif %}
+      <a href="{{ item.url }}" class="{{ class }}">
+          {{ item.title }}
+      </a>
+  {% endfor %}
 
 	<a href='javascript:void(0);' class='icon' onclick='onDropDown()'>Menu</a>
 </div>
