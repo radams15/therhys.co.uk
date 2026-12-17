@@ -4,7 +4,11 @@
 @import '_defs';
 
 html {
-	background-color: $bg;
+  color: #333;
+  background: #e4e4e4;
+  background: -webkit-gradient(linear, 0 0, 0 700, from(#ffffff), to(#dcdcdc));
+  background: linear-gradient(#ffffff, #dcdcdc 700px);
+  background-repeat: no-repeat; background-color: #dcdcdc;
 }
 
 html, body {
@@ -14,7 +18,7 @@ html, body {
 }
 
 body {
-        font-family: 'Ubuntu', sans-serif;
+  font: 13px/1.5 "Lucida Grande", "Lucida Sans Unicode", Helvetica, Arial, sans-serif;
 }
 
 .block {
@@ -36,9 +40,10 @@ body {
 }
 
 .content {
-    background-color: $content_bg;
-    border-radius: 10px;
-    margin-top: 30px;
+  margin-top: 26px; padding: 20px 26px; color: #333;
+  background: #fff; border: 1px solid #c4c4c4;
+  box-shadow: 0 2px 8px rgba(0,0,0,.12);
+  border-radius: 10px;
 }
 
 .sidebar {
@@ -141,7 +146,7 @@ li, li a {
 .footer {
     display: flex;
     align-items: center;
-    background-color: $content_bg;
+    // background-color: $content_bg;
     height:60px;
     padding: 10px;
     border-radius: 10px;

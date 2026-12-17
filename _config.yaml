@@ -1,2 +1,14 @@
 sass:
   sass_dir: _sass
+
+nav:
+  - title: About
+    url: '/about.html'
+  - title: Projects
+    url: '/projects.html'
+  - title: Blog
+    url: '/blog.html'
+  - title: Links
+    url: '/links.html'
+  - title: Contact
+    url: '/contact.html'
